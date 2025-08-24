@@ -1,0 +1,5 @@
+aiocoap>=0.4.7
+paho-mqtt>=1.6.0
+PyYAML>=6.0
+aiomqtt>=1.0.0
+netifaces>=0.11.0

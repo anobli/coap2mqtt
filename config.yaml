@@ -1,0 +1,39 @@
+mqtt:
+  host: localhost
+  port: 1883
+#  username: test1
+#  password: Test06620
+  client_id: coap2mqtt
+  base_topic: homeassistant
+
+coap:
+  discovery_interval: 30
+  server_port: 5683
+  request_timeout: 10
+  multicast_groups:
+    ipv4: 224.0.1.187
+    ipv6: ff02::fd
+  # Network interfaces for multicast (leave empty for auto-detection)
+  # Examples: ["eth0", "wlan0", "lo"]
+  interfaces: []
+
+homeassistant:
+  discovery_prefix: homeassistant
+  device_name_prefix: pandora
+
+development:
+  # Enable device removal functionality (for development use)
+  allow_device_removal: true
+
+storage:
+  # Persistent device registry storage
+  enabled: true
+  device_registry_file: "devices.json"
+  # Backup file rotations (0 to disable backups)
+  backup_count: 3
+  # Auto-save interval in seconds (0 to save only on changes)
+  auto_save_interval: 300
+  
+logging:
+  level: DEBUG
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
